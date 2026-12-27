@@ -1,0 +1,22 @@
+[package]
+name = "zonus-device-sdk"
+description = "The CLAP plugin layer the Zonus devices are written on."
+license = "MIT OR Apache-2.0"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+repository.workspace = true
+autotests = false
+
+[dependencies]
+zonus-clap-sys = { path = "../zonus-clap-sys" }
+zonus-clap-ext = { path = "../zonus-clap-ext" }
+serde_json = { version = "1.0.154", features = ["float_roundtrip"] }
+
+[dev-dependencies]
+zonus-device-testkit = { path = "../zonus-device-testkit" }
+
+# One integration-test binary (the lanes' "Fast merges on macOS" rule).
+[[test]]
+name = "sdk"
+path = "tests/sdk.rs"

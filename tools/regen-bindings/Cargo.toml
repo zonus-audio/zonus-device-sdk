@@ -1,0 +1,14 @@
+# Dev-only: regenerates the committed bindings of zonus-clap-sys and zonus-clap-ext. Its own
+# workspace, so bindgen and libclang stay out of the SDK's build and lock file.
+[package]
+name = "regen-bindings"
+description = "Regenerates the committed CLAP bindings with bindgen."
+license = "MIT OR Apache-2.0"
+edition = "2024"
+version = "0.1.0"
+publish = false
+
+[workspace]
+
+[dependencies]
+bindgen = { version = "0.73.2", default-features = false, features = ["runtime"] }

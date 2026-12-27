@@ -1,0 +1,13 @@
+[package]
+name = "zonus-clap-ext"
+description = "The Zonus custom CLAP extensions: ids, C structs and Rust types shared by the host and the devices."
+license = "MIT OR Apache-2.0"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+repository.workspace = true
+# The C header for the C++ devices: include/zonus/clap-ext.h.
+include = ["src/**", "include/**", "Cargo.toml"]
+
+[dependencies]
+zonus-clap-sys = { path = "../zonus-clap-sys" }

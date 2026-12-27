@@ -1,0 +1,10 @@
+[package]
+name = "zonus-clap-sys"
+description = "Raw bindings to the CLAP 1.2.10 headers, generated with bindgen."
+license = "MIT OR Apache-2.0"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+repository.workspace = true
+
+[dependencies]

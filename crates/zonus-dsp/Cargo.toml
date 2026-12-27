@@ -1,0 +1,18 @@
+[package]
+name = "zonus-dsp"
+description = "DSP shared by the Zonus app and its devices: the BS.1770 / EBU R128 loudness meter, biquads, a TPT state-variable filter, a Linkwitz-Riley crossover, envelope followers, delay lines, oversampling, windows and partitioned FFT convolution."
+license = "MIT OR Apache-2.0"
+edition.workspace = true
+version.workspace = true
+publish.workspace = true
+repository.workspace = true
+autotests = false
+
+[dependencies]
+# The FFT under the partitioned convolution (MIT OR Apache-2.0).
+realfft = "3.4.0"
+
+# One integration-test binary (the lanes' "Fast merges on macOS" rule).
+[[test]]
+name = "dsp"
+path = "tests/dsp.rs"

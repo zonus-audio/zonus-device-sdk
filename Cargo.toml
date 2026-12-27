@@ -1,0 +1,10 @@
+[workspace]
+resolver = "3"
+members = ["crates/zonus-clap-sys", "crates/zonus-clap-ext", "crates/zonus-device-sdk", "crates/zonus-dsp", "crates/zonus-theme", "crates/zonus-device-testkit"]
+exclude = ["tools"]
+
+[workspace.package]
+edition = "2024"
+version = "0.28.1"
+publish = false
+repository = "https://github.com/zonus-audio/zonus-device-sdk"
